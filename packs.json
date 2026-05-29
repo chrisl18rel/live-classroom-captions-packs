@@ -2,11 +2,19 @@
   "packs": [
     {
       "name": "Chemistry",
-      "description": "Core chemistry terms for high school: atoms, bonds, reactions, acids and bases, and more.",
+      "description": "Core chemistry terms for high school: atoms, bonds, reactions, acids and bases, plus tricky words Google often mistranslates (mole, base, solution, buffer, yield).",
       "subject": "Science",
-      "languages": ["es", "vi", "tl", "km", "fr", "de", "it"],
-      "terms": 43,
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 89,
       "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/chemistry.json"
+    },
+    {
+      "name": "Biology",
+      "description": "Core biology terms for high school: cells, genetics, evolution, ecology, taxonomy, plus tricky words Google often mistranslates (culture, strain, translation, host, vector, tissue).",
+      "subject": "Science",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 80,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/biology.json"
     }
   ]
 }
