@@ -1,0 +1,217 @@
+[
+  {
+    "term": "atom",
+    "translations": { "es": "átomo", "vi": "nguyên tử", "tl": "atomo", "km": "អាតូម", "fr": "atome", "de": "Atom", "it": "atomo" },
+    "notes": ""
+  },
+  {
+    "term": "molecule",
+    "translations": { "es": "molécula", "vi": "phân tử", "tl": "molekula", "km": "ម៉ូលេគុល", "fr": "molécule", "de": "Molekül", "it": "molecola" },
+    "notes": ""
+  },
+  {
+    "term": "element",
+    "translations": { "es": "elemento", "vi": "nguyên tố", "tl": "elemento", "km": "ធាតុ", "fr": "élément", "de": "Element", "it": "elemento" },
+    "notes": ""
+  },
+  {
+    "term": "compound",
+    "translations": { "es": "compuesto", "vi": "hợp chất", "tl": "kompuwesto", "km": "សមាសធាតុ", "fr": "composé", "de": "Verbindung", "it": "composto" },
+    "notes": "Google often mistranslates this as the everyday sense of compound."
+  },
+  {
+    "term": "mixture",
+    "translations": { "es": "mezcla", "vi": "hỗn hợp", "tl": "timpla", "km": "ល្បាយ", "fr": "mélange", "de": "Gemisch", "it": "miscela" },
+    "notes": ""
+  },
+  {
+    "term": "proton",
+    "translations": { "es": "protón", "vi": "proton", "tl": "proton", "km": "ប្រូតុង", "fr": "proton", "de": "Proton", "it": "protone" },
+    "notes": ""
+  },
+  {
+    "term": "neutron",
+    "translations": { "es": "neutrón", "vi": "neutron", "tl": "neutron", "km": "នឺត្រុង", "fr": "neutron", "de": "Neutron", "it": "neutrone" },
+    "notes": ""
+  },
+  {
+    "term": "electron",
+    "translations": { "es": "electrón", "vi": "electron", "tl": "elektron", "km": "អេឡិចត្រុង", "fr": "électron", "de": "Elektron", "it": "elettrone" },
+    "notes": ""
+  },
+  {
+    "term": "nucleus",
+    "translations": { "es": "núcleo", "vi": "hạt nhân", "tl": "nucleus", "km": "ស្នូល", "fr": "noyau", "de": "Atomkern", "it": "nucleo" },
+    "notes": ""
+  },
+  {
+    "term": "atomic number",
+    "translations": { "es": "número atómico", "vi": "số nguyên tử", "tl": "atomic number", "km": "លេខអាតូម", "fr": "numéro atomique", "de": "Ordnungszahl", "it": "numero atomico" },
+    "notes": ""
+  },
+  {
+    "term": "atomic mass",
+    "translations": { "es": "masa atómica", "vi": "khối lượng nguyên tử", "tl": "atomic mass", "km": "ម៉ាស់អាតូម", "fr": "masse atomique", "de": "Atommasse", "it": "massa atomica" },
+    "notes": ""
+  },
+  {
+    "term": "isotope",
+    "translations": { "es": "isótopo", "vi": "đồng vị", "tl": "isotopo", "km": "អ៊ីសូតូប", "fr": "isotope", "de": "Isotop", "it": "isotopo" },
+    "notes": ""
+  },
+  {
+    "term": "ion",
+    "translations": { "es": "ion", "vi": "ion", "tl": "ion", "km": "អ៊ីយ៉ុង", "fr": "ion", "de": "Ion", "it": "ione" },
+    "notes": ""
+  },
+  {
+    "term": "periodic table",
+    "translations": { "es": "tabla periódica", "vi": "bảng tuần hoàn", "tl": "periodic table", "km": "តារាងតាមកាលកំណត់", "fr": "tableau périodique", "de": "Periodensystem", "it": "tavola periodica" },
+    "notes": ""
+  },
+  {
+    "term": "chemical bond",
+    "translations": { "es": "enlace químico", "vi": "liên kết hóa học", "tl": "chemical bond", "km": "ចំណងគីមី", "fr": "liaison chimique", "de": "chemische Bindung", "it": "legame chimico" },
+    "notes": "Google often reads bond as a financial or adhesive term."
+  },
+  {
+    "term": "covalent bond",
+    "translations": { "es": "enlace covalente", "vi": "liên kết cộng hóa trị", "tl": "covalent bond", "km": "ចំណងកូវ៉ាឡង់", "fr": "liaison covalente", "de": "kovalente Bindung", "it": "legame covalente" },
+    "notes": ""
+  },
+  {
+    "term": "ionic bond",
+    "translations": { "es": "enlace iónico", "vi": "liên kết ion", "tl": "ionic bond", "km": "ចំណងអ៊ីយ៉ុង", "fr": "liaison ionique", "de": "Ionenbindung", "it": "legame ionico" },
+    "notes": ""
+  },
+  {
+    "term": "valence electron",
+    "translations": { "es": "electrón de valencia", "vi": "electron hóa trị", "tl": "valence electron", "km": "អេឡិចត្រុងវ៉ាឡង់", "fr": "électron de valence", "de": "Valenzelektron", "it": "elettrone di valenza" },
+    "notes": ""
+  },
+  {
+    "term": "chemical reaction",
+    "translations": { "es": "reacción química", "vi": "phản ứng hóa học", "tl": "reaksiyong kemikal", "km": "ប្រតិកម្មគីមី", "fr": "réaction chimique", "de": "chemische Reaktion", "it": "reazione chimica" },
+    "notes": ""
+  },
+  {
+    "term": "reactant",
+    "translations": { "es": "reactivo", "vi": "chất phản ứng", "tl": "reactant", "km": "សារធាតុប្រតិកម្ម", "fr": "réactif", "de": "Edukt", "it": "reagente" },
+    "notes": ""
+  },
+  {
+    "term": "product",
+    "translations": { "es": "producto", "vi": "sản phẩm", "tl": "produkto", "km": "ផលិតផល", "fr": "produit", "de": "Produkt", "it": "prodotto" },
+    "notes": "In a chemistry context, the substance formed by a reaction."
+  },
+  {
+    "term": "solution",
+    "translations": { "es": "disolución", "vi": "dung dịch", "tl": "solusyon", "km": "សូលុយស្យុង", "fr": "solution", "de": "Lösung", "it": "soluzione" },
+    "notes": "The chemistry sense (a dissolved mixture), not problem-solving."
+  },
+  {
+    "term": "solute",
+    "translations": { "es": "soluto", "vi": "chất tan", "tl": "solute", "km": "សារធាតុរលាយ", "fr": "soluté", "de": "gelöster Stoff", "it": "soluto" },
+    "notes": ""
+  },
+  {
+    "term": "solvent",
+    "translations": { "es": "disolvente", "vi": "dung môi", "tl": "solvent", "km": "សារធាតុរំលាយ", "fr": "solvant", "de": "Lösungsmittel", "it": "solvente" },
+    "notes": ""
+  },
+  {
+    "term": "concentration",
+    "translations": { "es": "concentración", "vi": "nồng độ", "tl": "konsentrasyon", "km": "កំហាប់", "fr": "concentration", "de": "Konzentration", "it": "concentrazione" },
+    "notes": ""
+  },
+  {
+    "term": "mole",
+    "translations": { "es": "mol", "vi": "mol", "tl": "mole", "km": "ម៉ូល", "fr": "mole", "de": "Mol", "it": "mole" },
+    "notes": "Google often translates this as the animal or skin mole."
+  },
+  {
+    "term": "molar mass",
+    "translations": { "es": "masa molar", "vi": "khối lượng mol", "tl": "molar mass", "km": "ម៉ាស់ម៉ូល", "fr": "masse molaire", "de": "molare Masse", "it": "massa molare" },
+    "notes": ""
+  },
+  {
+    "term": "acid",
+    "translations": { "es": "ácido", "vi": "axit", "tl": "asido", "km": "អាស៊ីត", "fr": "acide", "de": "Säure", "it": "acido" },
+    "notes": ""
+  },
+  {
+    "term": "base",
+    "translations": { "es": "base", "vi": "bazơ", "tl": "base", "km": "បាស", "fr": "base", "de": "Base", "it": "base" },
+    "notes": "The chemistry sense (opposite of acid), not a foundation or baseball base."
+  },
+  {
+    "term": "pH",
+    "translations": { "es": "pH", "vi": "độ pH", "tl": "pH", "km": "pH", "fr": "pH", "de": "pH-Wert", "it": "pH" },
+    "notes": ""
+  },
+  {
+    "term": "salt",
+    "translations": { "es": "sal", "vi": "muối", "tl": "asin", "km": "អំបិល", "fr": "sel", "de": "Salz", "it": "sale" },
+    "notes": "In chemistry, an ionic compound from an acid-base reaction, not only table salt."
+  },
+  {
+    "term": "oxidation",
+    "translations": { "es": "oxidación", "vi": "sự oxy hóa", "tl": "oksidasyon", "km": "អុកស៊ីដកម្ម", "fr": "oxydation", "de": "Oxidation", "it": "ossidazione" },
+    "notes": ""
+  },
+  {
+    "term": "reduction",
+    "translations": { "es": "reducción", "vi": "sự khử", "tl": "reduksiyon", "km": "រេដុកម្ម", "fr": "réduction", "de": "Reduktion", "it": "riduzione" },
+    "notes": "The chemistry sense (gain of electrons), not making something smaller." 
+  },
+  {
+    "term": "catalyst",
+    "translations": { "es": "catalizador", "vi": "chất xúc tác", "tl": "katalista", "km": "កាតាលីករ", "fr": "catalyseur", "de": "Katalysator", "it": "catalizzatore" },
+    "notes": ""
+  },
+  {
+    "term": "state of matter",
+    "translations": { "es": "estado de la materia", "vi": "trạng thái của vật chất", "tl": "estado ng bagay", "km": "ស្ថានភាពនៃរូបធាតុ", "fr": "état de la matière", "de": "Aggregatzustand", "it": "stato della materia" },
+    "notes": ""
+  },
+  {
+    "term": "density",
+    "translations": { "es": "densidad", "vi": "khối lượng riêng", "tl": "densidad", "km": "ដង់ស៊ីតេ", "fr": "densité", "de": "Dichte", "it": "densità" },
+    "notes": ""
+  },
+  {
+    "term": "boiling point",
+    "translations": { "es": "punto de ebullición", "vi": "điểm sôi", "tl": "punto ng kumukulo", "km": "ចំណុចរំពុះ", "fr": "point d'ébullition", "de": "Siedepunkt", "it": "punto di ebollizione" },
+    "notes": ""
+  },
+  {
+    "term": "melting point",
+    "translations": { "es": "punto de fusión", "vi": "điểm nóng chảy", "tl": "punto ng pagkatunaw", "km": "ចំណុចរលាយ", "fr": "point de fusion", "de": "Schmelzpunkt", "it": "punto di fusione" },
+    "notes": ""
+  },
+  {
+    "term": "chemical formula",
+    "translations": { "es": "fórmula química", "vi": "công thức hóa học", "tl": "chemical formula", "km": "រូបមន្តគីមី", "fr": "formule chimique", "de": "chemische Formel", "it": "formula chimica" },
+    "notes": ""
+  },
+  {
+    "term": "chemical equation",
+    "translations": { "es": "ecuación química", "vi": "phương trình hóa học", "tl": "chemical equation", "km": "សមីការគីមី", "fr": "équation chimique", "de": "chemische Gleichung", "it": "equazione chimica" },
+    "notes": ""
+  },
+  {
+    "term": "stoichiometry",
+    "translations": { "es": "estequiometría", "vi": "phép tính hóa học (cân bằng phản ứng)", "tl": "stoichiometry", "km": "ស្តូជីអូម៉េទ្រី", "fr": "stœchiométrie", "de": "Stöchiometrie", "it": "stechiometria" },
+    "notes": ""
+  },
+  {
+    "term": "electronegativity",
+    "translations": { "es": "electronegatividad", "vi": "độ âm điện", "tl": "electronegativity", "km": "អេឡិចត្រូអវិជ្ជមាន", "fr": "électronégativité", "de": "Elektronegativität", "it": "elettronegatività" },
+    "notes": ""
+  },
+  {
+    "term": "polar molecule",
+    "translations": { "es": "molécula polar", "vi": "phân tử phân cực", "tl": "polar molecule", "km": "ម៉ូលេគុលប៉ូល", "fr": "molécule polaire", "de": "polares Molekül", "it": "molecola polare" },
+    "notes": ""
+  }
+]
