@@ -15,6 +15,78 @@
       "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
       "terms": 80,
       "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/biology.json"
+    },
+    {
+      "name": "Earth & Space Science",
+      "description": "Core earth and space terms for high school: plate tectonics, rocks and minerals, weather and climate, oceans, astronomy, plus tricky words Google often mistranslates (fault, front, mantle, core, focus).",
+      "subject": "Science",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 105,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/earth-space-science.json"
+    },
+    {
+      "name": "Forensic Science",
+      "description": "Core forensics terms for high school: crime scene, fingerprints, DNA, blood, ballistics, toxicology, death investigation, plus tricky words Google often mistranslates (scale, primer, core, delta, loop, whorl, signature, staging).",
+      "subject": "Science",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 104,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/forensic-science.json"
+    },
+    {
+      "name": "Physics",
+      "description": "Core physics terms for high school: motion, forces, energy, electricity, magnetism, waves, optics, thermal and modern physics, plus tricky words Google often mistranslates (work, power, current, field, moment, spring, charge, medium, pitch).",
+      "subject": "Science",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 120,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/physics.json"
+    },
+    {
+      "name": "Anatomy & Physiology",
+      "description": "Core anatomy and physiology terms for high school: body systems, tissues, cells, and directional terms, plus tricky words Google often mistranslates (process, vessel, tract, cord, column, matter, origin, insertion, tone, plane).",
+      "subject": "Science",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 141,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/anatomy-physiology.json"
+    },
+    {
+      "name": "Microbiology",
+      "description": "Core microbiology terms for high school and intro college: bacteria, viruses, fungi, lab techniques, immunology, antibiotics, and epidemiology, plus tricky words Google often mistranslates (culture, strain, colony, medium, plate, stain, flora, reservoir, plaque, capsule, envelope).",
+      "subject": "Science",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 127,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/microbiology.json"
+    },
+    {
+      "name": "Geology",
+      "description": "Core geology terms for high school and intro college: minerals, rocks and the rock cycle, plate tectonics, structural geology, earthquakes, volcanoes, glaciers, streams, and geologic time, plus tricky words Google often mistranslates (strike, dip, fold, dome, basin, bedding, load, creep, slump, joint, dike, sill, terrane).",
+      "subject": "Science",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 134,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/geology.json"
+    },
+    {
+      "name": "Algebra",
+      "description": "Core algebra terms for high school: expressions, equations, functions, linear and quadratic relationships, polynomials, exponents, and sequences, plus tricky words Google often mistranslates (power, root, term, degree, base, slope, range, factor, expression).",
+      "subject": "Mathematics",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 86,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/algebra.json"
+    },
+    {
+      "name": "Calculus",
+      "description": "Core calculus terms for high school AP and intro college: limits, derivatives, integrals, applications, differential equations, and series, plus tricky words Google often mistranslates (limit, domain, range, root, field, secant, tangent).",
+      "subject": "Mathematics",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 65,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/calculus.json"
+    },
+    {
+      "name": "Statistics",
+      "description": "Core statistics terms for high school AP and intro college: data, sampling, probability, distributions, confidence intervals, hypothesis testing, and regression, plus tricky words Google often mistranslates (mean, mode, range, treatment, event, complement, bias, significant).",
+      "subject": "Mathematics",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it", "ar", "zh-CN", "zh-TW", "pt", "ru", "ht", "hmn", "ur"],
+      "terms": 75,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/statistics.json"
     }
   ]
 }
