@@ -1,0 +1,12 @@
+{
+  "packs": [
+    {
+      "name": "Chemistry",
+      "description": "Core chemistry terms for high school: atoms, bonds, reactions, acids and bases, and more.",
+      "subject": "Science",
+      "languages": ["es", "vi", "tl", "km", "fr", "de", "it"],
+      "terms": 43,
+      "url": "https://chrisl18rel.github.io/live-classroom-captions-packs/chemistry.json"
+    }
+  ]
+}
