@@ -1,217 +1,1871 @@
 [
   {
+    "term": "acid",
+    "translations": {
+      "es": "ácido",
+      "vi": "axit",
+      "tl": "asido",
+      "km": "អាស៊ីត",
+      "fr": "acide",
+      "de": "Säure",
+      "it": "acido",
+      "ar": "حمض",
+      "zh-CN": "酸",
+      "zh-TW": "酸",
+      "pt": "ácido",
+      "ru": "кислота",
+      "ht": "asid",
+      "hmn": "acid",
+      "ur": "تیزاب"
+    },
+    "notes": ""
+  },
+  {
+    "term": "alkali metal",
+    "translations": {
+      "es": "metal alcalino",
+      "vi": "kim loại kiềm",
+      "tl": "",
+      "km": "",
+      "fr": "métal alcalin",
+      "de": "Alkalimetall",
+      "it": "metallo alcalino",
+      "ar": "فلز قلوي",
+      "zh-CN": "碱金属",
+      "zh-TW": "鹼金屬",
+      "pt": "metal alcalino",
+      "ru": "щелочной металл",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Group 1 metals."
+  },
+  {
+    "term": "alloy",
+    "translations": {
+      "es": "aleación",
+      "vi": "hợp kim",
+      "tl": "",
+      "km": "",
+      "fr": "alliage",
+      "de": "Legierung",
+      "it": "lega",
+      "ar": "سبيكة",
+      "zh-CN": "合金",
+      "zh-TW": "合金",
+      "pt": "liga",
+      "ru": "сплав",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A metal mixture, not \"a loy.\""
+  },
+  {
+    "term": "aqueous solution",
+    "translations": {
+      "es": "disolución acuosa",
+      "vi": "dung dịch nước",
+      "tl": "",
+      "km": "",
+      "fr": "solution aqueuse",
+      "de": "wässrige Lösung",
+      "it": "soluzione acquosa",
+      "ar": "محلول مائي",
+      "zh-CN": "水溶液",
+      "zh-TW": "水溶液",
+      "pt": "solução aquosa",
+      "ru": "водный раствор",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Dissolved in water."
+  },
+  {
     "term": "atom",
-    "translations": { "es": "átomo", "vi": "nguyên tử", "tl": "atomo", "km": "អាតូម", "fr": "atome", "de": "Atom", "it": "atomo" },
-    "notes": ""
-  },
-  {
-    "term": "molecule",
-    "translations": { "es": "molécula", "vi": "phân tử", "tl": "molekula", "km": "ម៉ូលេគុល", "fr": "molécule", "de": "Molekül", "it": "molecola" },
-    "notes": ""
-  },
-  {
-    "term": "element",
-    "translations": { "es": "elemento", "vi": "nguyên tố", "tl": "elemento", "km": "ធាតុ", "fr": "élément", "de": "Element", "it": "elemento" },
-    "notes": ""
-  },
-  {
-    "term": "compound",
-    "translations": { "es": "compuesto", "vi": "hợp chất", "tl": "kompuwesto", "km": "សមាសធាតុ", "fr": "composé", "de": "Verbindung", "it": "composto" },
-    "notes": "Google often mistranslates this as the everyday sense of compound."
-  },
-  {
-    "term": "mixture",
-    "translations": { "es": "mezcla", "vi": "hỗn hợp", "tl": "timpla", "km": "ល្បាយ", "fr": "mélange", "de": "Gemisch", "it": "miscela" },
-    "notes": ""
-  },
-  {
-    "term": "proton",
-    "translations": { "es": "protón", "vi": "proton", "tl": "proton", "km": "ប្រូតុង", "fr": "proton", "de": "Proton", "it": "protone" },
-    "notes": ""
-  },
-  {
-    "term": "neutron",
-    "translations": { "es": "neutrón", "vi": "neutron", "tl": "neutron", "km": "នឺត្រុង", "fr": "neutron", "de": "Neutron", "it": "neutrone" },
-    "notes": ""
-  },
-  {
-    "term": "electron",
-    "translations": { "es": "electrón", "vi": "electron", "tl": "elektron", "km": "អេឡិចត្រុង", "fr": "électron", "de": "Elektron", "it": "elettrone" },
-    "notes": ""
-  },
-  {
-    "term": "nucleus",
-    "translations": { "es": "núcleo", "vi": "hạt nhân", "tl": "nucleus", "km": "ស្នូល", "fr": "noyau", "de": "Atomkern", "it": "nucleo" },
-    "notes": ""
-  },
-  {
-    "term": "atomic number",
-    "translations": { "es": "número atómico", "vi": "số nguyên tử", "tl": "atomic number", "km": "លេខអាតូម", "fr": "numéro atomique", "de": "Ordnungszahl", "it": "numero atomico" },
+    "translations": {
+      "es": "átomo",
+      "vi": "nguyên tử",
+      "tl": "atomo",
+      "km": "អាតូម",
+      "fr": "atome",
+      "de": "Atom",
+      "it": "atomo",
+      "ar": "ذرة",
+      "zh-CN": "原子",
+      "zh-TW": "原子",
+      "pt": "átomo",
+      "ru": "атом",
+      "ht": "atòm",
+      "hmn": "atom",
+      "ur": "ایٹم"
+    },
     "notes": ""
   },
   {
     "term": "atomic mass",
-    "translations": { "es": "masa atómica", "vi": "khối lượng nguyên tử", "tl": "atomic mass", "km": "ម៉ាស់អាតូម", "fr": "masse atomique", "de": "Atommasse", "it": "massa atomica" },
+    "translations": {
+      "es": "masa atómica",
+      "vi": "khối lượng nguyên tử",
+      "tl": "atomic mass",
+      "km": "ម៉ាស់អាតូម",
+      "fr": "masse atomique",
+      "de": "Atommasse",
+      "it": "massa atomica",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
     "notes": ""
   },
   {
-    "term": "isotope",
-    "translations": { "es": "isótopo", "vi": "đồng vị", "tl": "isotopo", "km": "អ៊ីសូតូប", "fr": "isotope", "de": "Isotop", "it": "isotopo" },
-    "notes": ""
-  },
-  {
-    "term": "ion",
-    "translations": { "es": "ion", "vi": "ion", "tl": "ion", "km": "អ៊ីយ៉ុង", "fr": "ion", "de": "Ion", "it": "ione" },
-    "notes": ""
-  },
-  {
-    "term": "periodic table",
-    "translations": { "es": "tabla periódica", "vi": "bảng tuần hoàn", "tl": "periodic table", "km": "តារាងតាមកាលកំណត់", "fr": "tableau périodique", "de": "Periodensystem", "it": "tavola periodica" },
-    "notes": ""
-  },
-  {
-    "term": "chemical bond",
-    "translations": { "es": "enlace químico", "vi": "liên kết hóa học", "tl": "chemical bond", "km": "ចំណងគីមី", "fr": "liaison chimique", "de": "chemische Bindung", "it": "legame chimico" },
-    "notes": "Google often reads bond as a financial or adhesive term."
-  },
-  {
-    "term": "covalent bond",
-    "translations": { "es": "enlace covalente", "vi": "liên kết cộng hóa trị", "tl": "covalent bond", "km": "ចំណងកូវ៉ាឡង់", "fr": "liaison covalente", "de": "kovalente Bindung", "it": "legame covalente" },
-    "notes": ""
-  },
-  {
-    "term": "ionic bond",
-    "translations": { "es": "enlace iónico", "vi": "liên kết ion", "tl": "ionic bond", "km": "ចំណងអ៊ីយ៉ុង", "fr": "liaison ionique", "de": "Ionenbindung", "it": "legame ionico" },
-    "notes": ""
-  },
-  {
-    "term": "valence electron",
-    "translations": { "es": "electrón de valencia", "vi": "electron hóa trị", "tl": "valence electron", "km": "អេឡិចត្រុងវ៉ាឡង់", "fr": "électron de valence", "de": "Valenzelektron", "it": "elettrone di valenza" },
-    "notes": ""
-  },
-  {
-    "term": "chemical reaction",
-    "translations": { "es": "reacción química", "vi": "phản ứng hóa học", "tl": "reaksiyong kemikal", "km": "ប្រតិកម្មគីមី", "fr": "réaction chimique", "de": "chemische Reaktion", "it": "reazione chimica" },
-    "notes": ""
-  },
-  {
-    "term": "reactant",
-    "translations": { "es": "reactivo", "vi": "chất phản ứng", "tl": "reactant", "km": "សារធាតុប្រតិកម្ម", "fr": "réactif", "de": "Edukt", "it": "reagente" },
-    "notes": ""
-  },
-  {
-    "term": "product",
-    "translations": { "es": "producto", "vi": "sản phẩm", "tl": "produkto", "km": "ផលិតផល", "fr": "produit", "de": "Produkt", "it": "prodotto" },
-    "notes": "In a chemistry context, the substance formed by a reaction."
-  },
-  {
-    "term": "solution",
-    "translations": { "es": "disolución", "vi": "dung dịch", "tl": "solusyon", "km": "សូលុយស្យុង", "fr": "solution", "de": "Lösung", "it": "soluzione" },
-    "notes": "The chemistry sense (a dissolved mixture), not problem-solving."
-  },
-  {
-    "term": "solute",
-    "translations": { "es": "soluto", "vi": "chất tan", "tl": "solute", "km": "សារធាតុរលាយ", "fr": "soluté", "de": "gelöster Stoff", "it": "soluto" },
-    "notes": ""
-  },
-  {
-    "term": "solvent",
-    "translations": { "es": "disolvente", "vi": "dung môi", "tl": "solvent", "km": "សារធាតុរំលាយ", "fr": "solvant", "de": "Lösungsmittel", "it": "solvente" },
-    "notes": ""
-  },
-  {
-    "term": "concentration",
-    "translations": { "es": "concentración", "vi": "nồng độ", "tl": "konsentrasyon", "km": "កំហាប់", "fr": "concentration", "de": "Konzentration", "it": "concentrazione" },
-    "notes": ""
-  },
-  {
-    "term": "mole",
-    "translations": { "es": "mol", "vi": "mol", "tl": "mole", "km": "ម៉ូល", "fr": "mole", "de": "Mol", "it": "mole" },
-    "notes": "Google often translates this as the animal or skin mole."
-  },
-  {
-    "term": "molar mass",
-    "translations": { "es": "masa molar", "vi": "khối lượng mol", "tl": "molar mass", "km": "ម៉ាស់ម៉ូល", "fr": "masse molaire", "de": "molare Masse", "it": "massa molare" },
-    "notes": ""
-  },
-  {
-    "term": "acid",
-    "translations": { "es": "ácido", "vi": "axit", "tl": "asido", "km": "អាស៊ីត", "fr": "acide", "de": "Säure", "it": "acido" },
+    "term": "atomic number",
+    "translations": {
+      "es": "número atómico",
+      "vi": "số nguyên tử",
+      "tl": "atomic number",
+      "km": "លេខអាតូម",
+      "fr": "numéro atomique",
+      "de": "Ordnungszahl",
+      "it": "numero atomico",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
     "notes": ""
   },
   {
     "term": "base",
-    "translations": { "es": "base", "vi": "bazơ", "tl": "base", "km": "បាស", "fr": "base", "de": "Base", "it": "base" },
+    "translations": {
+      "es": "base",
+      "vi": "bazơ",
+      "tl": "base",
+      "km": "បាស",
+      "fr": "base",
+      "de": "Base",
+      "it": "base",
+      "ar": "قاعدة",
+      "zh-CN": "碱",
+      "zh-TW": "鹼",
+      "pt": "base",
+      "ru": "основание",
+      "ht": "baz",
+      "hmn": "base",
+      "ur": "اساس"
+    },
     "notes": "The chemistry sense (opposite of acid), not a foundation or baseball base."
   },
   {
-    "term": "pH",
-    "translations": { "es": "pH", "vi": "độ pH", "tl": "pH", "km": "pH", "fr": "pH", "de": "pH-Wert", "it": "pH" },
+    "term": "boiling point",
+    "translations": {
+      "es": "punto de ebullición",
+      "vi": "điểm sôi",
+      "tl": "punto ng kumukulo",
+      "km": "ចំណុចរំពុះ",
+      "fr": "point d'ébullition",
+      "de": "Siedepunkt",
+      "it": "punto di ebollizione",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
     "notes": ""
   },
   {
-    "term": "salt",
-    "translations": { "es": "sal", "vi": "muối", "tl": "asin", "km": "អំបិល", "fr": "sel", "de": "Salz", "it": "sale" },
-    "notes": "In chemistry, an ionic compound from an acid-base reaction, not only table salt."
+    "term": "bond energy",
+    "translations": {
+      "es": "energía de enlace",
+      "vi": "năng lượng liên kết",
+      "tl": "",
+      "km": "",
+      "fr": "énergie de liaison",
+      "de": "Bindungsenergie",
+      "it": "energia di legame",
+      "ar": "طاقة الرابطة",
+      "zh-CN": "键能",
+      "zh-TW": "鍵能",
+      "pt": "energia de ligação",
+      "ru": "энергия связи",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Energy of a chemical bond; \"bond\" not financial."
   },
   {
-    "term": "oxidation",
-    "translations": { "es": "oxidación", "vi": "sự oxy hóa", "tl": "oksidasyon", "km": "អុកស៊ីដកម្ម", "fr": "oxydation", "de": "Oxidation", "it": "ossidazione" },
-    "notes": ""
-  },
-  {
-    "term": "reduction",
-    "translations": { "es": "reducción", "vi": "sự khử", "tl": "reduksiyon", "km": "រេដុកម្ម", "fr": "réduction", "de": "Reduktion", "it": "riduzione" },
-    "notes": "The chemistry sense (gain of electrons), not making something smaller." 
+    "term": "buffer",
+    "translations": {
+      "es": "disolución amortiguadora",
+      "vi": "dung dịch đệm",
+      "tl": "",
+      "km": "",
+      "fr": "solution tampon",
+      "de": "Puffer",
+      "it": "soluzione tampone",
+      "ar": "محلول منظم",
+      "zh-CN": "缓冲溶液",
+      "zh-TW": "緩衝溶液",
+      "pt": "solução tampão",
+      "ru": "буферный раствор",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A solution resisting pH change, not a polishing pad or memory buffer."
   },
   {
     "term": "catalyst",
-    "translations": { "es": "catalizador", "vi": "chất xúc tác", "tl": "katalista", "km": "កាតាលីករ", "fr": "catalyseur", "de": "Katalysator", "it": "catalizzatore" },
+    "translations": {
+      "es": "catalizador",
+      "vi": "chất xúc tác",
+      "tl": "katalista",
+      "km": "កាតាលីករ",
+      "fr": "catalyseur",
+      "de": "Katalysator",
+      "it": "catalizzatore",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
     "notes": ""
   },
   {
-    "term": "state of matter",
-    "translations": { "es": "estado de la materia", "vi": "trạng thái của vật chất", "tl": "estado ng bagay", "km": "ស្ថានភាពនៃរូបធាតុ", "fr": "état de la matière", "de": "Aggregatzustand", "it": "stato della materia" },
-    "notes": ""
+    "term": "charge",
+    "translations": {
+      "es": "carga",
+      "vi": "điện tích",
+      "tl": "",
+      "km": "",
+      "fr": "charge",
+      "de": "Ladung",
+      "it": "carica",
+      "ar": "شحنة",
+      "zh-CN": "电荷",
+      "zh-TW": "電荷",
+      "pt": "carga",
+      "ru": "заряд",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Electric charge, not a fee or an attack."
   },
   {
-    "term": "density",
-    "translations": { "es": "densidad", "vi": "khối lượng riêng", "tl": "densidad", "km": "ដង់ស៊ីតេ", "fr": "densité", "de": "Dichte", "it": "densità" },
-    "notes": ""
+    "term": "chemical bond",
+    "translations": {
+      "es": "enlace químico",
+      "vi": "liên kết hóa học",
+      "tl": "chemical bond",
+      "km": "ចំណងគីមី",
+      "fr": "liaison chimique",
+      "de": "chemische Bindung",
+      "it": "legame chimico",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Google often reads bond as a financial or adhesive term."
   },
   {
-    "term": "boiling point",
-    "translations": { "es": "punto de ebullición", "vi": "điểm sôi", "tl": "punto ng kumukulo", "km": "ចំណុចរំពុះ", "fr": "point d'ébullition", "de": "Siedepunkt", "it": "punto di ebollizione" },
-    "notes": ""
-  },
-  {
-    "term": "melting point",
-    "translations": { "es": "punto de fusión", "vi": "điểm nóng chảy", "tl": "punto ng pagkatunaw", "km": "ចំណុចរលាយ", "fr": "point de fusion", "de": "Schmelzpunkt", "it": "punto di fusione" },
+    "term": "chemical equation",
+    "translations": {
+      "es": "ecuación química",
+      "vi": "phương trình hóa học",
+      "tl": "chemical equation",
+      "km": "សមីការគីមី",
+      "fr": "équation chimique",
+      "de": "chemische Gleichung",
+      "it": "equazione chimica",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
     "notes": ""
   },
   {
     "term": "chemical formula",
-    "translations": { "es": "fórmula química", "vi": "công thức hóa học", "tl": "chemical formula", "km": "រូបមន្តគីមី", "fr": "formule chimique", "de": "chemische Formel", "it": "formula chimica" },
+    "translations": {
+      "es": "fórmula química",
+      "vi": "công thức hóa học",
+      "tl": "chemical formula",
+      "km": "រូបមន្តគីមី",
+      "fr": "formule chimique",
+      "de": "chemische Formel",
+      "it": "formula chimica",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
     "notes": ""
   },
   {
-    "term": "chemical equation",
-    "translations": { "es": "ecuación química", "vi": "phương trình hóa học", "tl": "chemical equation", "km": "សមីការគីមី", "fr": "équation chimique", "de": "chemische Gleichung", "it": "equazione chimica" },
+    "term": "chemical reaction",
+    "translations": {
+      "es": "reacción química",
+      "vi": "phản ứng hóa học",
+      "tl": "reaksiyong kemikal",
+      "km": "ប្រតិកម្មគីមី",
+      "fr": "réaction chimique",
+      "de": "chemische Reaktion",
+      "it": "reazione chimica",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
     "notes": ""
   },
   {
-    "term": "stoichiometry",
-    "translations": { "es": "estequiometría", "vi": "phép tính hóa học (cân bằng phản ứng)", "tl": "stoichiometry", "km": "ស្តូជីអូម៉េទ្រី", "fr": "stœchiométrie", "de": "Stöchiometrie", "it": "stechiometria" },
+    "term": "combustion",
+    "translations": {
+      "es": "combustión",
+      "vi": "sự cháy",
+      "tl": "",
+      "km": "",
+      "fr": "combustion",
+      "de": "Verbrennung",
+      "it": "combustione",
+      "ar": "احتراق",
+      "zh-CN": "燃烧",
+      "zh-TW": "燃燒",
+      "pt": "combustão",
+      "ru": "горение",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Burning reaction."
+  },
+  {
+    "term": "compound",
+    "translations": {
+      "es": "compuesto",
+      "vi": "hợp chất",
+      "tl": "kompuwesto",
+      "km": "សមាសធាតុ",
+      "fr": "composé",
+      "de": "Verbindung",
+      "it": "composto",
+      "ar": "مركب",
+      "zh-CN": "化合物",
+      "zh-TW": "化合物",
+      "pt": "composto",
+      "ru": "соединение",
+      "ht": "konpoze",
+      "hmn": "compound",
+      "ur": "مرکب"
+    },
+    "notes": "Google often mistranslates this as the everyday sense of compound."
+  },
+  {
+    "term": "concentration",
+    "translations": {
+      "es": "concentración",
+      "vi": "nồng độ",
+      "tl": "konsentrasyon",
+      "km": "កំហាប់",
+      "fr": "concentration",
+      "de": "Konzentration",
+      "it": "concentrazione",
+      "ar": "تركيز",
+      "zh-CN": "浓度",
+      "zh-TW": "濃度",
+      "pt": "concentração",
+      "ru": "концентрация",
+      "ht": "konsantrasyon",
+      "hmn": "concentration",
+      "ur": "ارتکاز"
+    },
+    "notes": ""
+  },
+  {
+    "term": "condensation",
+    "translations": {
+      "es": "condensación",
+      "vi": "sự ngưng tụ",
+      "tl": "",
+      "km": "",
+      "fr": "condensation",
+      "de": "Kondensation",
+      "it": "condensazione",
+      "ar": "تكثف",
+      "zh-CN": "冷凝",
+      "zh-TW": "冷凝",
+      "pt": "condensação",
+      "ru": "конденсация",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Gas to liquid; not the \"summary\" sense."
+  },
+  {
+    "term": "conductivity",
+    "translations": {
+      "es": "conductividad",
+      "vi": "độ dẫn điện",
+      "tl": "",
+      "km": "",
+      "fr": "conductivité",
+      "de": "Leitfähigkeit",
+      "it": "conduttività",
+      "ar": "ناقلية",
+      "zh-CN": "电导率",
+      "zh-TW": "電導率",
+      "pt": "condutividade",
+      "ru": "проводимость",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Ability to conduct current/heat."
+  },
+  {
+    "term": "conductor",
+    "translations": {
+      "es": "conductor",
+      "vi": "chất dẫn điện",
+      "tl": "",
+      "km": "",
+      "fr": "conducteur",
+      "de": "Leiter",
+      "it": "conduttore",
+      "ar": "موصل",
+      "zh-CN": "导体",
+      "zh-TW": "導體",
+      "pt": "condutor",
+      "ru": "проводник",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Conducts electricity, not an orchestra or train conductor."
+  },
+  {
+    "term": "corrosion",
+    "translations": {
+      "es": "corrosión",
+      "vi": "sự ăn mòn",
+      "tl": "",
+      "km": "",
+      "fr": "corrosion",
+      "de": "Korrosion",
+      "it": "corrosione",
+      "ar": "تآكل",
+      "zh-CN": "腐蚀",
+      "zh-TW": "腐蝕",
+      "pt": "corrosão",
+      "ru": "коррозия",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Chemical deterioration of metal."
+  },
+  {
+    "term": "covalent bond",
+    "translations": {
+      "es": "enlace covalente",
+      "vi": "liên kết cộng hóa trị",
+      "tl": "covalent bond",
+      "km": "ចំណងកូវ៉ាឡង់",
+      "fr": "liaison covalente",
+      "de": "kovalente Bindung",
+      "it": "legame covalente",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": ""
+  },
+  {
+    "term": "density",
+    "translations": {
+      "es": "densidad",
+      "vi": "khối lượng riêng",
+      "tl": "densidad",
+      "km": "ដង់ស៊ីតេ",
+      "fr": "densité",
+      "de": "Dichte",
+      "it": "densità",
+      "ar": "كثافة",
+      "zh-CN": "密度",
+      "zh-TW": "密度",
+      "pt": "densidade",
+      "ru": "плотность",
+      "ht": "dansite",
+      "hmn": "density",
+      "ur": "کثافت"
+    },
+    "notes": ""
+  },
+  {
+    "term": "dissolve",
+    "translations": {
+      "es": "disolver",
+      "vi": "hòa tan",
+      "tl": "",
+      "km": "",
+      "fr": "dissoudre",
+      "de": "lösen",
+      "it": "dissolvere",
+      "ar": "يذوب",
+      "zh-CN": "溶解",
+      "zh-TW": "溶解",
+      "pt": "dissolver",
+      "ru": "растворять",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Go into solution, not to end/disband."
+  },
+  {
+    "term": "double bond",
+    "translations": {
+      "es": "enlace doble",
+      "vi": "liên kết đôi",
+      "tl": "",
+      "km": "",
+      "fr": "liaison double",
+      "de": "Doppelbindung",
+      "it": "doppio legame",
+      "ar": "رابطة مزدوجة",
+      "zh-CN": "双键",
+      "zh-TW": "雙鍵",
+      "pt": "ligação dupla",
+      "ru": "двойная связь",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A bond, not a financial bond."
+  },
+  {
+    "term": "electron",
+    "translations": {
+      "es": "electrón",
+      "vi": "electron",
+      "tl": "elektron",
+      "km": "អេឡិចត្រុង",
+      "fr": "électron",
+      "de": "Elektron",
+      "it": "elettrone",
+      "ar": "إلكترون",
+      "zh-CN": "电子",
+      "zh-TW": "電子",
+      "pt": "elétron",
+      "ru": "электрон",
+      "ht": "elektron",
+      "hmn": "electron",
+      "ur": "برقیہ"
+    },
     "notes": ""
   },
   {
     "term": "electronegativity",
-    "translations": { "es": "electronegatividad", "vi": "độ âm điện", "tl": "electronegativity", "km": "អេឡិចត្រូអវិជ្ជមាន", "fr": "électronégativité", "de": "Elektronegativität", "it": "elettronegatività" },
+    "translations": {
+      "es": "electronegatividad",
+      "vi": "độ âm điện",
+      "tl": "electronegativity",
+      "km": "អេឡិចត្រូអវិជ្ជមាន",
+      "fr": "électronégativité",
+      "de": "Elektronegativität",
+      "it": "elettronegatività",
+      "ar": "السالبية الكهربائية",
+      "zh-CN": "电负性",
+      "zh-TW": "電負度",
+      "pt": "eletronegatividade",
+      "ru": "электроотрицательность",
+      "ht": "elektronegativite",
+      "hmn": "electronegativity",
+      "ur": "برقی منفیت"
+    },
     "notes": ""
   },
   {
-    "term": "polar molecule",
-    "translations": { "es": "molécula polar", "vi": "phân tử phân cực", "tl": "polar molecule", "km": "ម៉ូលេគុលប៉ូល", "fr": "molécule polaire", "de": "polares Molekül", "it": "molecola polare" },
+    "term": "element",
+    "translations": {
+      "es": "elemento",
+      "vi": "nguyên tố",
+      "tl": "elemento",
+      "km": "ធាតុ",
+      "fr": "élément",
+      "de": "Element",
+      "it": "elemento",
+      "ar": "عنصر",
+      "zh-CN": "元素",
+      "zh-TW": "元素",
+      "pt": "elemento",
+      "ru": "элемент",
+      "ht": "eleman",
+      "hmn": "element",
+      "ur": "عنصر"
+    },
     "notes": ""
+  },
+  {
+    "term": "evaporation",
+    "translations": {
+      "es": "evaporación",
+      "vi": "sự bay hơi",
+      "tl": "",
+      "km": "",
+      "fr": "évaporation",
+      "de": "Verdunstung",
+      "it": "evaporazione",
+      "ar": "تبخر",
+      "zh-CN": "蒸发",
+      "zh-TW": "蒸發",
+      "pt": "evaporação",
+      "ru": "испарение",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Liquid to gas at the surface."
+  },
+  {
+    "term": "family",
+    "translations": {
+      "es": "familia",
+      "vi": "họ (nhóm)",
+      "tl": "pamilya",
+      "km": "",
+      "fr": "famille",
+      "de": "Familie",
+      "it": "famiglia",
+      "ar": "عائلة",
+      "zh-CN": "族",
+      "zh-TW": "族",
+      "pt": "família",
+      "ru": "семейство",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A periodic table family (group), not relatives."
+  },
+  {
+    "term": "group",
+    "translations": {
+      "es": "grupo",
+      "vi": "nhóm",
+      "tl": "grupo",
+      "km": "",
+      "fr": "groupe",
+      "de": "Gruppe",
+      "it": "gruppo",
+      "ar": "مجموعة",
+      "zh-CN": "族",
+      "zh-TW": "族",
+      "pt": "grupo",
+      "ru": "группа",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A column of the periodic table, not a group of people."
+  },
+  {
+    "term": "halogen",
+    "translations": {
+      "es": "halógeno",
+      "vi": "halogen",
+      "tl": "",
+      "km": "",
+      "fr": "halogène",
+      "de": "Halogen",
+      "it": "alogeno",
+      "ar": "هالوجين",
+      "zh-CN": "卤素",
+      "zh-TW": "鹵素",
+      "pt": "halogênio",
+      "ru": "галоген",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Group 17 elements."
+  },
+  {
+    "term": "heat",
+    "translations": {
+      "es": "calor",
+      "vi": "nhiệt",
+      "tl": "init",
+      "km": "",
+      "fr": "chaleur",
+      "de": "Wärme",
+      "it": "calore",
+      "ar": "حرارة",
+      "zh-CN": "热",
+      "zh-TW": "熱",
+      "pt": "calor",
+      "ru": "теплота",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Thermal energy transfer, not spiciness or pressure-to-perform."
+  },
+  {
+    "term": "hydrogen bond",
+    "translations": {
+      "es": "enlace de hidrógeno",
+      "vi": "liên kết hydro",
+      "tl": "",
+      "km": "",
+      "fr": "liaison hydrogène",
+      "de": "Wasserstoffbrückenbindung",
+      "it": "legame a idrogeno",
+      "ar": "رابطة هيدروجينية",
+      "zh-CN": "氢键",
+      "zh-TW": "氫鍵",
+      "pt": "ligação de hidrogênio",
+      "ru": "водородная связь",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "An intermolecular bond, not financial."
+  },
+  {
+    "term": "indicator",
+    "translations": {
+      "es": "indicador",
+      "vi": "chất chỉ thị",
+      "tl": "",
+      "km": "",
+      "fr": "indicateur",
+      "de": "Indikator",
+      "it": "indicatore",
+      "ar": "كاشف",
+      "zh-CN": "指示剂",
+      "zh-TW": "指示劑",
+      "pt": "indicador",
+      "ru": "индикатор",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "An acid-base indicator dye, not a turn signal or a metric."
+  },
+  {
+    "term": "ion",
+    "translations": {
+      "es": "ion",
+      "vi": "ion",
+      "tl": "ion",
+      "km": "អ៊ីយ៉ុង",
+      "fr": "ion",
+      "de": "Ion",
+      "it": "ione",
+      "ar": "أيون",
+      "zh-CN": "离子",
+      "zh-TW": "離子",
+      "pt": "íon",
+      "ru": "ион",
+      "ht": "iyon",
+      "hmn": "ion",
+      "ur": "آئن"
+    },
+    "notes": ""
+  },
+  {
+    "term": "ionic bond",
+    "translations": {
+      "es": "enlace iónico",
+      "vi": "liên kết ion",
+      "tl": "ionic bond",
+      "km": "ចំណងអ៊ីយ៉ុង",
+      "fr": "liaison ionique",
+      "de": "Ionenbindung",
+      "it": "legame ionico",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": ""
+  },
+  {
+    "term": "isotope",
+    "translations": {
+      "es": "isótopo",
+      "vi": "đồng vị",
+      "tl": "isotopo",
+      "km": "អ៊ីសូតូប",
+      "fr": "isotope",
+      "de": "Isotop",
+      "it": "isotopo",
+      "ar": "نظير",
+      "zh-CN": "同位素",
+      "zh-TW": "同位素",
+      "pt": "isótopo",
+      "ru": "изотоп",
+      "ht": "izotòp",
+      "hmn": "isotope",
+      "ur": "آاسوٹوپ"
+    },
+    "notes": ""
+  },
+  {
+    "term": "mass",
+    "translations": {
+      "es": "masa",
+      "vi": "khối lượng",
+      "tl": "masa",
+      "km": "",
+      "fr": "masse",
+      "de": "Masse",
+      "it": "massa",
+      "ar": "كتلة",
+      "zh-CN": "质量",
+      "zh-TW": "質量",
+      "pt": "massa",
+      "ru": "масса",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Physical quantity (amount of matter), not a crowd or a church Mass."
+  },
+  {
+    "term": "matter",
+    "translations": {
+      "es": "materia",
+      "vi": "vật chất",
+      "tl": "materya",
+      "km": "",
+      "fr": "matière",
+      "de": "Materie",
+      "it": "materia",
+      "ar": "مادة",
+      "zh-CN": "物质",
+      "zh-TW": "物質",
+      "pt": "matéria",
+      "ru": "вещество",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "The chemistry sense (substance/stuff), not \"issue/affair.\""
+  },
+  {
+    "term": "melting point",
+    "translations": {
+      "es": "punto de fusión",
+      "vi": "điểm nóng chảy",
+      "tl": "punto ng pagkatunaw",
+      "km": "ចំណុចរលាយ",
+      "fr": "point de fusion",
+      "de": "Schmelzpunkt",
+      "it": "punto di fusione",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": ""
+  },
+  {
+    "term": "metal",
+    "translations": {
+      "es": "metal",
+      "vi": "kim loại",
+      "tl": "metal",
+      "km": "",
+      "fr": "métal",
+      "de": "Metall",
+      "it": "metallo",
+      "ar": "فلز",
+      "zh-CN": "金属",
+      "zh-TW": "金屬",
+      "pt": "metal",
+      "ru": "металл",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A metallic element, not heavy-metal music."
+  },
+  {
+    "term": "metallic bond",
+    "translations": {
+      "es": "enlace metálico",
+      "vi": "liên kết kim loại",
+      "tl": "",
+      "km": "",
+      "fr": "liaison métallique",
+      "de": "Metallbindung",
+      "it": "legame metallico",
+      "ar": "رابطة فلزية",
+      "zh-CN": "金属键",
+      "zh-TW": "金屬鍵",
+      "pt": "ligação metálica",
+      "ru": "металлическая связь",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A bond, not financial."
+  },
+  {
+    "term": "mixture",
+    "translations": {
+      "es": "mezcla",
+      "vi": "hỗn hợp",
+      "tl": "timpla",
+      "km": "ល្បាយ",
+      "fr": "mélange",
+      "de": "Gemisch",
+      "it": "miscela",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": ""
+  },
+  {
+    "term": "molar mass",
+    "translations": {
+      "es": "masa molar",
+      "vi": "khối lượng mol",
+      "tl": "molar mass",
+      "km": "ម៉ាស់ម៉ូល",
+      "fr": "masse molaire",
+      "de": "molare Masse",
+      "it": "massa molare",
+      "ar": "الكتلة المولية",
+      "zh-CN": "摩尔质量",
+      "zh-TW": "莫耳質量",
+      "pt": "massa molar",
+      "ru": "молярная масса",
+      "ht": "mas molè",
+      "hmn": "molar mass",
+      "ur": "مولر کمیت"
+    },
+    "notes": ""
+  },
+  {
+    "term": "mole",
+    "translations": {
+      "es": "mol",
+      "vi": "mol",
+      "tl": "mole",
+      "km": "ម៉ូល",
+      "fr": "mole",
+      "de": "Mol",
+      "it": "mole",
+      "ar": "مول",
+      "zh-CN": "摩尔",
+      "zh-TW": "莫耳",
+      "pt": "mol",
+      "ru": "моль",
+      "ht": "mòl",
+      "hmn": "mole",
+      "ur": "مول"
+    },
+    "notes": "Google often translates this as the animal or skin mole."
+  },
+  {
+    "term": "molecule",
+    "translations": {
+      "es": "molécula",
+      "vi": "phân tử",
+      "tl": "molekula",
+      "km": "ម៉ូលេគុល",
+      "fr": "molécule",
+      "de": "Molekül",
+      "it": "molecola",
+      "ar": "جزيء",
+      "zh-CN": "分子",
+      "zh-TW": "分子",
+      "pt": "molécula",
+      "ru": "молекула",
+      "ht": "molekil",
+      "hmn": "molecule",
+      "ur": "سالمہ"
+    },
+    "notes": ""
+  },
+  {
+    "term": "neutralization",
+    "translations": {
+      "es": "neutralización",
+      "vi": "sự trung hòa",
+      "tl": "",
+      "km": "",
+      "fr": "neutralisation",
+      "de": "Neutralisation",
+      "it": "neutralizzazione",
+      "ar": "تعادل",
+      "zh-CN": "中和",
+      "zh-TW": "中和",
+      "pt": "neutralização",
+      "ru": "нейтрализация",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Acid + base reaction, not the \"render harmless\" sense."
+  },
+  {
+    "term": "neutron",
+    "translations": {
+      "es": "neutrón",
+      "vi": "neutron",
+      "tl": "neutron",
+      "km": "នឺត្រុង",
+      "fr": "neutron",
+      "de": "Neutron",
+      "it": "neutrone",
+      "ar": "نيوترون",
+      "zh-CN": "中子",
+      "zh-TW": "中子",
+      "pt": "nêutron",
+      "ru": "нейтрон",
+      "ht": "netwon",
+      "hmn": "neutron",
+      "ur": "نیوٹرون"
+    },
+    "notes": ""
+  },
+  {
+    "term": "noble gas",
+    "translations": {
+      "es": "gas noble",
+      "vi": "khí hiếm",
+      "tl": "",
+      "km": "",
+      "fr": "gaz noble",
+      "de": "Edelgas",
+      "it": "gas nobile",
+      "ar": "غاز نبيل",
+      "zh-CN": "稀有气体",
+      "zh-TW": "惰性氣體",
+      "pt": "gás nobre",
+      "ru": "благородный газ",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Group 18 gases; \"noble\" not the aristocratic sense."
+  },
+  {
+    "term": "nonmetal",
+    "translations": {
+      "es": "no metal",
+      "vi": "phi kim",
+      "tl": "",
+      "km": "",
+      "fr": "non-métal",
+      "de": "Nichtmetall",
+      "it": "non metallo",
+      "ar": "لافلز",
+      "zh-CN": "非金属",
+      "zh-TW": "非金屬",
+      "pt": "não metal",
+      "ru": "неметалл",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A non-metallic element."
+  },
+  {
+    "term": "nonpolar molecule",
+    "translations": {
+      "es": "molécula no polar",
+      "vi": "phân tử không phân cực",
+      "tl": "",
+      "km": "",
+      "fr": "molécule apolaire",
+      "de": "unpolares Molekül",
+      "it": "molecola apolare",
+      "ar": "جزيء غير قطبي",
+      "zh-CN": "非极性分子",
+      "zh-TW": "非極性分子",
+      "pt": "molécula apolar",
+      "ru": "неполярная молекула",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Even charge distribution."
+  },
+  {
+    "term": "nucleus",
+    "translations": {
+      "es": "núcleo",
+      "vi": "hạt nhân",
+      "tl": "nucleus",
+      "km": "ស្នូល",
+      "fr": "noyau",
+      "de": "Atomkern",
+      "it": "nucleo",
+      "ar": "نواة",
+      "zh-CN": "原子核",
+      "zh-TW": "原子核",
+      "pt": "núcleo",
+      "ru": "ядро",
+      "ht": "nwayo",
+      "hmn": "nucleus",
+      "ur": "مرکزہ"
+    },
+    "notes": ""
+  },
+  {
+    "term": "orbital",
+    "translations": {
+      "es": "orbital",
+      "vi": "orbital",
+      "tl": "",
+      "km": "",
+      "fr": "orbitale",
+      "de": "Orbital",
+      "it": "orbitale",
+      "ar": "مدار",
+      "zh-CN": "轨道",
+      "zh-TW": "軌域",
+      "pt": "orbital",
+      "ru": "орбиталь",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Region where an electron is likely; not orbital (eye/space) sense."
+  },
+  {
+    "term": "oxidation",
+    "translations": {
+      "es": "oxidación",
+      "vi": "sự oxy hóa",
+      "tl": "oksidasyon",
+      "km": "អុកស៊ីដកម្ម",
+      "fr": "oxydation",
+      "de": "Oxidation",
+      "it": "ossidazione",
+      "ar": "أكسدة",
+      "zh-CN": "氧化",
+      "zh-TW": "氧化",
+      "pt": "oxidação",
+      "ru": "окисление",
+      "ht": "oksidasyon",
+      "hmn": "oxidation",
+      "ur": "تکسید"
+    },
+    "notes": ""
+  },
+  {
+    "term": "period",
+    "translations": {
+      "es": "período",
+      "vi": "chu kỳ",
+      "tl": "",
+      "km": "",
+      "fr": "période",
+      "de": "Periode",
+      "it": "periodo",
+      "ar": "دورة",
+      "zh-CN": "周期",
+      "zh-TW": "週期",
+      "pt": "período",
+      "ru": "период",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A row of the periodic table, not a time span or punctuation."
+  },
+  {
+    "term": "periodic table",
+    "translations": {
+      "es": "tabla periódica",
+      "vi": "bảng tuần hoàn",
+      "tl": "periodic table",
+      "km": "តារាងតាមកាលកំណត់",
+      "fr": "tableau périodique",
+      "de": "Periodensystem",
+      "it": "tavola periodica",
+      "ar": "الجدول الدوري",
+      "zh-CN": "元素周期表",
+      "zh-TW": "元素週期表",
+      "pt": "tabela periódica",
+      "ru": "периодическая таблица",
+      "ht": "tab peryodik",
+      "hmn": "periodic table",
+      "ur": "دوری جدول"
+    },
+    "notes": ""
+  },
+  {
+    "term": "pH",
+    "translations": {
+      "es": "pH",
+      "vi": "độ pH",
+      "tl": "pH",
+      "km": "pH",
+      "fr": "pH",
+      "de": "pH-Wert",
+      "it": "pH",
+      "ar": "الرقم الهيدروجيني",
+      "zh-CN": "pH值",
+      "zh-TW": "pH值",
+      "pt": "pH",
+      "ru": "pH",
+      "ht": "pH",
+      "hmn": "pH",
+      "ur": "پی ایچ"
+    },
+    "notes": ""
+  },
+  {
+    "term": "polar bond",
+    "translations": {
+      "es": "enlace polar",
+      "vi": "liên kết phân cực",
+      "tl": "",
+      "km": "",
+      "fr": "liaison polaire",
+      "de": "polare Bindung",
+      "it": "legame polare",
+      "ar": "رابطة قطبية",
+      "zh-CN": "极性键",
+      "zh-TW": "極性鍵",
+      "pt": "ligação polar",
+      "ru": "полярная связь",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Unequal electron sharing; bond not financial."
+  },
+  {
+    "term": "polar molecule",
+    "translations": {
+      "es": "molécula polar",
+      "vi": "phân tử phân cực",
+      "tl": "polar molecule",
+      "km": "ម៉ូលេគុលប៉ូល",
+      "fr": "molécule polaire",
+      "de": "polares Molekül",
+      "it": "molecola polare",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": ""
+  },
+  {
+    "term": "precipitate",
+    "translations": {
+      "es": "precipitado",
+      "vi": "kết tủa",
+      "tl": "",
+      "km": "",
+      "fr": "précipité",
+      "de": "Niederschlag",
+      "it": "precipitato",
+      "ar": "راسب",
+      "zh-CN": "沉淀",
+      "zh-TW": "沉澱",
+      "pt": "precipitado",
+      "ru": "осадок",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "A solid that forms in solution (noun), not \"to hasten.\""
+  },
+  {
+    "term": "pressure",
+    "translations": {
+      "es": "presión",
+      "vi": "áp suất",
+      "tl": "presyon",
+      "km": "",
+      "fr": "pression",
+      "de": "Druck",
+      "it": "pressione",
+      "ar": "ضغط",
+      "zh-CN": "压强",
+      "zh-TW": "壓強",
+      "pt": "pressão",
+      "ru": "давление",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Force per area, not social/emotional pressure."
+  },
+  {
+    "term": "product",
+    "translations": {
+      "es": "producto",
+      "vi": "sản phẩm",
+      "tl": "produkto",
+      "km": "ផលិតផល",
+      "fr": "produit",
+      "de": "Produkt",
+      "it": "prodotto",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "In a chemistry context, the substance formed by a reaction."
+  },
+  {
+    "term": "proton",
+    "translations": {
+      "es": "protón",
+      "vi": "proton",
+      "tl": "proton",
+      "km": "ប្រូតុង",
+      "fr": "proton",
+      "de": "Proton",
+      "it": "protone",
+      "ar": "بروتون",
+      "zh-CN": "质子",
+      "zh-TW": "質子",
+      "pt": "próton",
+      "ru": "протон",
+      "ht": "pwoton",
+      "hmn": "proton",
+      "ur": "پروٹون"
+    },
+    "notes": ""
+  },
+  {
+    "term": "reactant",
+    "translations": {
+      "es": "reactivo",
+      "vi": "chất phản ứng",
+      "tl": "reactant",
+      "km": "សារធាតុប្រតិកម្ម",
+      "fr": "réactif",
+      "de": "Edukt",
+      "it": "reagente",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": ""
+  },
+  {
+    "term": "reduction",
+    "translations": {
+      "es": "reducción",
+      "vi": "sự khử",
+      "tl": "reduksiyon",
+      "km": "រេដុកម្ម",
+      "fr": "réduction",
+      "de": "Reduktion",
+      "it": "riduzione",
+      "ar": "اختزال",
+      "zh-CN": "还原",
+      "zh-TW": "還原",
+      "pt": "redução",
+      "ru": "восстановление",
+      "ht": "rediksyon",
+      "hmn": "reduction",
+      "ur": "کمی"
+    },
+    "notes": "The chemistry sense (gain of electrons), not making something smaller."
+  },
+  {
+    "term": "salt",
+    "translations": {
+      "es": "sal",
+      "vi": "muối",
+      "tl": "asin",
+      "km": "អំបិល",
+      "fr": "sel",
+      "de": "Salz",
+      "it": "sale",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "In chemistry, an ionic compound from an acid-base reaction, not only table salt."
+  },
+  {
+    "term": "saturated solution",
+    "translations": {
+      "es": "disolución saturada",
+      "vi": "dung dịch bão hòa",
+      "tl": "",
+      "km": "",
+      "fr": "solution saturée",
+      "de": "gesättigte Lösung",
+      "it": "soluzione satura",
+      "ar": "محلول مشبع",
+      "zh-CN": "饱和溶液",
+      "zh-TW": "飽和溶液",
+      "pt": "solução saturada",
+      "ru": "насыщенный раствор",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Holds the maximum dissolved solute; \"saturated\" not the fat sense."
+  },
+  {
+    "term": "shell",
+    "translations": {
+      "es": "capa",
+      "vi": "lớp electron",
+      "tl": "",
+      "km": "",
+      "fr": "couche",
+      "de": "Schale",
+      "it": "guscio",
+      "ar": "غلاف",
+      "zh-CN": "电子层",
+      "zh-TW": "電子層",
+      "pt": "camada",
+      "ru": "оболочка",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Electron shell, not a seashell or bombshell."
+  },
+  {
+    "term": "solubility",
+    "translations": {
+      "es": "solubilidad",
+      "vi": "độ tan",
+      "tl": "",
+      "km": "",
+      "fr": "solubilité",
+      "de": "Löslichkeit",
+      "it": "solubilità",
+      "ar": "ذوبانية",
+      "zh-CN": "溶解度",
+      "zh-TW": "溶解度",
+      "pt": "solubilidade",
+      "ru": "растворимость",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "How much solute dissolves; not \"solvability.\""
+  },
+  {
+    "term": "solute",
+    "translations": {
+      "es": "soluto",
+      "vi": "chất tan",
+      "tl": "solute",
+      "km": "សារធាតុរលាយ",
+      "fr": "soluté",
+      "de": "gelöster Stoff",
+      "it": "soluto",
+      "ar": "مذاب",
+      "zh-CN": "溶质",
+      "zh-TW": "溶質",
+      "pt": "soluto",
+      "ru": "растворённое вещество",
+      "ht": "solite",
+      "hmn": "solute",
+      "ur": "حل شونده مادہ"
+    },
+    "notes": ""
+  },
+  {
+    "term": "solution",
+    "translations": {
+      "es": "disolución",
+      "vi": "dung dịch",
+      "tl": "solusyon",
+      "km": "សូលុយស្យុង",
+      "fr": "solution",
+      "de": "Lösung",
+      "it": "soluzione",
+      "ar": "محلول",
+      "zh-CN": "溶液",
+      "zh-TW": "溶液",
+      "pt": "solução",
+      "ru": "раствор",
+      "ht": "solisyon",
+      "hmn": "solution",
+      "ur": "محلول"
+    },
+    "notes": "The chemistry sense (a dissolved mixture), not problem-solving."
+  },
+  {
+    "term": "solvent",
+    "translations": {
+      "es": "disolvente",
+      "vi": "dung môi",
+      "tl": "solvent",
+      "km": "សារធាតុរំលាយ",
+      "fr": "solvant",
+      "de": "Lösungsmittel",
+      "it": "solvente",
+      "ar": "مذيب",
+      "zh-CN": "溶剂",
+      "zh-TW": "溶劑",
+      "pt": "solvente",
+      "ru": "растворитель",
+      "ht": "solvan",
+      "hmn": "solvent",
+      "ur": "محلل"
+    },
+    "notes": ""
+  },
+  {
+    "term": "state of matter",
+    "translations": {
+      "es": "estado de la materia",
+      "vi": "trạng thái của vật chất",
+      "tl": "estado ng bagay",
+      "km": "ស្ថានភាពនៃរូបធាតុ",
+      "fr": "état de la matière",
+      "de": "Aggregatzustand",
+      "it": "stato della materia",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": ""
+  },
+  {
+    "term": "stoichiometry",
+    "translations": {
+      "es": "estequiometría",
+      "vi": "phép tính hóa học (cân bằng phản ứng)",
+      "tl": "stoichiometry",
+      "km": "ស្តូជីអូម៉េទ្រី",
+      "fr": "stœchiométrie",
+      "de": "Stöchiometrie",
+      "it": "stechiometria",
+      "ar": "قياس اتحادية العناصر",
+      "zh-CN": "化学计量",
+      "zh-TW": "化學計量",
+      "pt": "estequiometria",
+      "ru": "стехиометрия",
+      "ht": "esteyometri",
+      "hmn": "stoichiometry",
+      "ur": "اسٹوئکیومیٹری"
+    },
+    "notes": ""
+  },
+  {
+    "term": "strong acid",
+    "translations": {
+      "es": "ácido fuerte",
+      "vi": "axit mạnh",
+      "tl": "",
+      "km": "",
+      "fr": "acide fort",
+      "de": "starke Säure",
+      "it": "acido forte",
+      "ar": "حمض قوي",
+      "zh-CN": "强酸",
+      "zh-TW": "強酸",
+      "pt": "ácido forte",
+      "ru": "сильная кислота",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Fully dissociates; \"strong\" in the acid sense."
+  },
+  {
+    "term": "strong base",
+    "translations": {
+      "es": "base fuerte",
+      "vi": "bazơ mạnh",
+      "tl": "",
+      "km": "",
+      "fr": "base forte",
+      "de": "starke Base",
+      "it": "base forte",
+      "ar": "قاعدة قوية",
+      "zh-CN": "强碱",
+      "zh-TW": "強鹼",
+      "pt": "base forte",
+      "ru": "сильное основание",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Fully dissociates; base in the chemistry sense."
+  },
+  {
+    "term": "sublimation",
+    "translations": {
+      "es": "sublimación",
+      "vi": "sự thăng hoa",
+      "tl": "",
+      "km": "",
+      "fr": "sublimation",
+      "de": "Sublimation",
+      "it": "sublimazione",
+      "ar": "تسامي",
+      "zh-CN": "升华",
+      "zh-TW": "昇華",
+      "pt": "sublimação",
+      "ru": "сублимация",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Solid directly to gas; not the psychological sense."
+  },
+  {
+    "term": "temperature",
+    "translations": {
+      "es": "temperatura",
+      "vi": "nhiệt độ",
+      "tl": "temperatura",
+      "km": "",
+      "fr": "température",
+      "de": "Temperatur",
+      "it": "temperatura",
+      "ar": "درجة الحرارة",
+      "zh-CN": "温度",
+      "zh-TW": "溫度",
+      "pt": "temperatura",
+      "ru": "температура",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Thermal quantity."
+  },
+  {
+    "term": "titration",
+    "translations": {
+      "es": "valoración",
+      "vi": "chuẩn độ",
+      "tl": "",
+      "km": "",
+      "fr": "titrage",
+      "de": "Titration",
+      "it": "titolazione",
+      "ar": "معايرة",
+      "zh-CN": "滴定",
+      "zh-TW": "滴定",
+      "pt": "titulação",
+      "ru": "титрование",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Volumetric analysis technique."
+  },
+  {
+    "term": "unsaturated solution",
+    "translations": {
+      "es": "disolución no saturada",
+      "vi": "dung dịch chưa bão hòa",
+      "tl": "",
+      "km": "",
+      "fr": "solution insaturée",
+      "de": "ungesättigte Lösung",
+      "it": "soluzione insatura",
+      "ar": "محلول غير مشبع",
+      "zh-CN": "不饱和溶液",
+      "zh-TW": "不飽和溶液",
+      "pt": "solução insaturada",
+      "ru": "ненасыщенный раствор",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Can dissolve more solute; not the dietary-fat sense."
+  },
+  {
+    "term": "valence electron",
+    "translations": {
+      "es": "electrón de valencia",
+      "vi": "electron hóa trị",
+      "tl": "valence electron",
+      "km": "អេឡិចត្រុងវ៉ាឡង់",
+      "fr": "électron de valence",
+      "de": "Valenzelektron",
+      "it": "elettrone di valenza",
+      "ar": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "pt": "",
+      "ru": "",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": ""
+  },
+  {
+    "term": "vapor pressure",
+    "translations": {
+      "es": "presión de vapor",
+      "vi": "áp suất hơi",
+      "tl": "",
+      "km": "",
+      "fr": "pression de vapeur",
+      "de": "Dampfdruck",
+      "it": "pressione di vapore",
+      "ar": "ضغط البخار",
+      "zh-CN": "蒸气压",
+      "zh-TW": "蒸氣壓",
+      "pt": "pressão de vapor",
+      "ru": "давление пара",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Pressure of a vapor above its liquid."
+  },
+  {
+    "term": "weak acid",
+    "translations": {
+      "es": "ácido débil",
+      "vi": "axit yếu",
+      "tl": "",
+      "km": "",
+      "fr": "acide faible",
+      "de": "schwache Säure",
+      "it": "acido debole",
+      "ar": "حمض ضعيف",
+      "zh-CN": "弱酸",
+      "zh-TW": "弱酸",
+      "pt": "ácido fraco",
+      "ru": "слабая кислота",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Partially dissociates."
+  },
+  {
+    "term": "weak base",
+    "translations": {
+      "es": "base débil",
+      "vi": "bazơ yếu",
+      "tl": "",
+      "km": "",
+      "fr": "base faible",
+      "de": "schwache Base",
+      "it": "base debole",
+      "ar": "قاعدة ضعيفة",
+      "zh-CN": "弱碱",
+      "zh-TW": "弱鹼",
+      "pt": "base fraca",
+      "ru": "слабое основание",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Partially dissociates."
+  },
+  {
+    "term": "yield",
+    "translations": {
+      "es": "rendimiento",
+      "vi": "hiệu suất",
+      "tl": "",
+      "km": "",
+      "fr": "rendement",
+      "de": "Ausbeute",
+      "it": "resa",
+      "ar": "مردود",
+      "zh-CN": "产率",
+      "zh-TW": "產率",
+      "pt": "rendimento",
+      "ru": "выход",
+      "ht": "",
+      "hmn": "",
+      "ur": ""
+    },
+    "notes": "Amount of product formed, not road-yield or surrender."
   }
 ]
